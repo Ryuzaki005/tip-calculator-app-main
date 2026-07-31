@@ -27,6 +27,9 @@
 
   --card-max-width: 57.5rem;
   --input-height: 3rem;
+  --btn-height: 3.0625rem;
+  --input-padding-left: 2.5rem;
+  --icon-size: 1.0625rem;
 }
 
 /* Reset */
@@ -116,15 +119,15 @@ body {
 }
 
 .input-icon img {
-  width: 1.0625rem;
-  height: 1.0625rem;
+  width: var(--icon-size);
+  height: var(--icon-size);
 }
 
 .input-wrapper input {
   width: 100%;
   height: var(--input-height);
   padding: 0 var(--spacing-md);
-  padding-left: 2.5rem;
+  padding-left: var(--input-padding-left);
   border: none;
   background: transparent;
   font-family: var(--font-family);
@@ -172,21 +175,17 @@ body {
 .tip-buttons {
   border: none;
   padding: 0;
-  display: contents;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
 }
 
 .tip-buttons legend {
   margin-bottom: var(--spacing-sm);
 }
 
-.tip-buttons {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--spacing-md);
-}
-
 .tip-buttons__btn {
-  height: 3.0625rem;
+  height: var(--btn-height);
   border: none;
   border-radius: var(--radius-sm);
   background-color: var(--color-dark);
@@ -215,8 +214,7 @@ body {
 
 /* Custom tip input (replaces button) */
 .tip-buttons__custom-input {
-  height: 3.0625rem;
-  border: none;
+  height: var(--btn-height);
   border-radius: var(--radius-sm);
   background-color: var(--color-grey-50);
   color: var(--color-dark);
@@ -274,7 +272,7 @@ body {
 /* Reset Button */
 .reset-btn {
   margin-top: auto;
-  height: 3.0625rem;
+  height: var(--btn-height);
   border: none;
   border-radius: var(--radius-sm);
   background-color: var(--color-grey-500);
