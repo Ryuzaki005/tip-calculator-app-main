@@ -195,9 +195,11 @@ body {
   font-weight: 700;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease;
+  width: 120px;
 }
 
 .tip-buttons__btn:hover {
+  /* background-color: var(--color-grey-500); */
   background-color: var(--color-grey-200);
   color: var(--color-dark);
 }
@@ -226,7 +228,19 @@ body {
   outline: none;
   border: 2px solid transparent;
   transition: border-color 0.2s ease;
+  width: 120px;
+
+  /* Pour Firefox */
+  /* -moz-appearance: textfield; */
 }
+
+/* Pour Chrome, Safari, Edge et Opera */
+.tip-buttons__custom-input::-webkit-outer-spin-button,
+.tip-buttons__custom-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
 
 .tip-buttons__custom-input:focus {
   border-color: var(--color-primary);
