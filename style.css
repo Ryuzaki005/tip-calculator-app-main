@@ -297,14 +297,14 @@ body {
   color: var(--color-white);
 }
 
-/* Focus states */
-.input-wrapper:focus-within {
-  border-color: var(--color-primary);
-}
-
 /* Hover on input fields */
 .input-wrapper:hover {
   border-color: var(--color-grey-400);
+}
+
+/* Focus states */
+.input-wrapper:focus-within {
+  border-color: var(--color-primary);
 }
 
 /* Mobile: max-width 640px */
