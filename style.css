@@ -296,3 +296,42 @@ body {
   background-color: var(--color-primary-dark);
   color: var(--color-white);
 }
+
+/* Focus states */
+.input-wrapper:focus-within {
+  border-color: var(--color-primary);
+}
+
+/* Hover on input fields */
+.input-wrapper:hover {
+  border-color: var(--color-grey-400);
+}
+
+/* Mobile: max-width 640px */
+@media (max-width: 640px) {
+  body {
+    padding: 0;
+    justify-content: flex-start;
+  }
+
+  .logo {
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .calculator {
+    grid-template-columns: 1fr;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    padding: var(--spacing-xl) var(--spacing-md);
+    margin-top: auto;
+  }
+
+  .tip-buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .result-section {
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+  }
+}
