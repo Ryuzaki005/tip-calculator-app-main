@@ -34,7 +34,7 @@ function calculate() {
 
 function validatePeople() {
   const value = dom.peopleInput.value;
-  if (value === '' || Number(value) === 0) {
+  if (value === '' || Number(value) <= 0) {
     dom.peopleField.classList.add('field--error');
     state.numPeople = 0;
   } else {
@@ -49,10 +49,13 @@ function showCustomTipInput() {
   input.min = '0';
   input.className = 'tip-buttons__custom-input';
 
+  dom.tipButtons.forEach((b) => b.classList.remove('tip-buttons__btn--active'));
+
   dom.customTipBtn.replaceWith(input);
   input.focus();
 
   const commitCustomTip = () => {
+    input.removeEventListener('blur', commitCustomTip);
     const value = Number(input.value);
     state.tipPercent = isNaN(value) || value < 0 ? 0 : value;
     calculate();
