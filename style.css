@@ -308,7 +308,7 @@ body {
 /* Mobile: max-width 640px */
 @media (max-width: 640px) {
   body {
-    padding: 20px;
+    padding: 0;
     justify-content: flex-start;
   }
 
