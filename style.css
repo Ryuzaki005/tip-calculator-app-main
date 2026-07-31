@@ -71,3 +71,228 @@ body {
   grid-template-columns: 1fr 1fr;
   gap: var(--spacing-xl);
 }
+
+/* Input Section */
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* Field */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  position: relative;
+}
+
+.field label,
+.tip-buttons legend {
+  font-size: var(--font-size-label);
+  color: var(--color-grey-500);
+  letter-spacing: 0.05em;
+}
+
+/* Input Wrapper */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-grey-50);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.input-icon {
+  position: absolute;
+  left: var(--spacing-md);
+  color: var(--color-grey-400);
+  font-size: var(--font-size-input);
+  display: flex;
+  align-items: center;
+}
+
+.input-icon img {
+  width: 1.0625rem;
+  height: 1.0625rem;
+}
+
+.input-wrapper input {
+  width: 100%;
+  height: var(--input-height);
+  padding: 0 var(--spacing-md);
+  padding-left: 2.5rem;
+  border: none;
+  background: transparent;
+  font-family: var(--font-family);
+  font-size: var(--font-size-input);
+  font-weight: 700;
+  color: var(--color-dark);
+  text-align: right;
+  outline: none;
+}
+
+.input-wrapper input::placeholder {
+  color: var(--color-grey-400);
+}
+
+/* Remove number input spinners */
+.input-wrapper input[type="number"]::-webkit-outer-spin-button,
+.input-wrapper input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input-wrapper input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Error state */
+.error-msg {
+  display: none;
+  font-size: var(--font-size-small);
+  color: var(--color-error);
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.field--error .input-wrapper {
+  border-color: var(--color-error);
+}
+
+.field--error .error-msg {
+  display: block;
+}
+
+/* Tip Buttons */
+.tip-buttons {
+  border: none;
+  padding: 0;
+  display: contents;
+}
+
+.tip-buttons legend {
+  margin-bottom: var(--spacing-sm);
+}
+
+.tip-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+.tip-buttons__btn {
+  height: 3.0625rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  font-family: var(--font-family);
+  font-size: var(--font-size-input);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tip-buttons__btn:hover {
+  background-color: var(--color-grey-200);
+  color: var(--color-dark);
+}
+
+.tip-buttons__btn--active {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.tip-buttons__btn--active:hover {
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+/* Custom tip input (replaces button) */
+.tip-buttons__custom-input {
+  height: 3.0625rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-grey-50);
+  color: var(--color-dark);
+  font-family: var(--font-family);
+  font-size: var(--font-size-input);
+  font-weight: 700;
+  text-align: right;
+  padding: 0 var(--spacing-md);
+  outline: none;
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.tip-buttons__custom-input:focus {
+  border-color: var(--color-primary);
+}
+
+/* Result Section */
+.result-section {
+  background-color: var(--color-dark);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  height: 100%;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.result-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-label {
+  font-size: var(--font-size-input);
+  color: var(--color-white);
+}
+
+.result-sub {
+  font-size: var(--font-size-small);
+  color: var(--color-grey-400);
+}
+
+.result-value {
+  font-size: var(--font-size-result-value);
+  color: var(--color-primary);
+}
+
+/* Reset Button */
+.reset-btn {
+  margin-top: auto;
+  height: 3.0625rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-grey-500);
+  color: var(--color-dark);
+  font-family: var(--font-family);
+  font-size: var(--font-size-input);
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.reset-btn--active {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.reset-btn--active:hover {
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+}
